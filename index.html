@@ -64,9 +64,10 @@
                                 <li><a href="#collection" class="nav-link">Solution</a></li>
                                 <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
                                 <li><a href="#team" class="nav-link">Team</a></li>
+                                <li><a href="https://www.youlabs.kr" target="_blank" class="nav-link">Portfolio</a></li>
                             </ul>
 
-                            <div class="nav-img infiniteBounce">
+                            <div class="nav-img2 infiniteBounce ">
                                 <img src="images/nav-wrapper-img.png" alt="nav-img">
                             </div>
 
@@ -501,7 +502,43 @@
             </div>
         </footer>
     </div>
+    <a href="https://www.youlabs.kr" target="_blank" rel="noopener noreferrer" class="floating-btn" aria-label="제작문의">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+        <span>포트폴리오</span>
+    </a>
 
+    <style>
+        .floating-btn {
+          position: fixed;
+          bottom: 24px;
+          right: 24px;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          padding: 14px 22px;
+          background-color: #2563eb; /* 브랜드 포인트 컬러 */
+          color: #ffffff;
+          font-size: 15px;
+          font-weight: 600;
+          text-decoration: none;
+          border-radius: 9999px; /* 캡슐 형태 */
+          box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+          z-index: 9999;
+          transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .floating-btn:hover {
+          background-color: #1d4ed8;
+          transform: translateY(-3px);
+          box-shadow: 0 6px 20px rgba(37, 99, 235, 0.45);
+        }
+
+        .floating-btn:active {
+          transform: translateY(0);
+        }
+    </style>
 
 
 

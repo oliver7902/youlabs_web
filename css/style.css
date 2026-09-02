@@ -372,6 +372,12 @@ header .nav-menu {
   top: 50%;
   right: 30%;
 }
+.nav-img2 {
+  position: absolute;
+  top: 50%;
+  margin-left: 100px;
+  right: 30%;
+}
 
 .nav-shapes .particle-white {
   position: absolute;
