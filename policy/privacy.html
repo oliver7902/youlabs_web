@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>스포맨 개인정보처리방침</title>
+    <title data-en="SPOMAN Privacy Policy">스포맨 개인정보처리방침</title>
     <style>
         body {
             font-family: 'Noto Sans KR', 'Malgun Gothic', Dotum, sans-serif;
@@ -137,11 +137,64 @@
             font-weight: bold;
             color: #555;
         }
+
+        /* 언어 전환: <html data-lang> 은 lang.js 가 정한다 */
+        html[data-lang="en"] [data-lang-block="ko"],
+        html:not([data-lang="en"]) [data-lang-block="en"],
+        html:not([data-lang]) .lang-switch {
+            display: none;
+        }
+        .lang-switch {
+            max-width: 800px;
+            margin: -8px auto 8px;
+            text-align: right;
+            font-size: 14px;
+            line-height: 1;
+        }
+        .lang-switch a {
+            display: inline-block;
+            padding: 10px 6px;
+            color: #888;
+            text-decoration: none;
+        }
+        .lang-switch a[aria-current="true"] {
+            color: #1a73e8;
+            font-weight: bold;
+        }
+        .lang-switch span {
+            color: #ccc;
+        }
+        [data-lang-block="en"] p {
+            text-align: left;
+        }
+        .translation-note {
+            font-size: 13px;
+            color: #666;
+            background-color: #f9f9f9;
+            border: 1px solid #eee;
+            border-radius: 4px;
+            padding: 10px 12px;
+            margin-bottom: 30px;
+        }
+        /* 영어판 표: 제목 칸 줄바꿈을 허용하고, 폰에서 넘치면 표 안에서만 가로로 밀린다 */
+        [data-lang-block="en"] th {
+            white-space: normal;
+        }
+        [data-lang-block="en"] .table-scroll {
+            overflow-x: auto;
+        }
     </style>
+    <script src="lang.js"></script>
 </head>
 <body>
 
-<div class="privacy-wrap">
+<nav class="lang-switch" aria-label="언어 / Language">
+    <a href="?lang=ko" data-set-lang="ko" lang="ko">한국어</a>
+    <span aria-hidden="true">|</span>
+    <a href="?lang=en" data-set-lang="en" lang="en">English</a>
+</nav>
+
+<div class="privacy-wrap" data-lang-block="ko">
     <h2>개인정보 처리방침</h2>
 
     <p>주식회사 유랩스(이하 “회사”라 함)는 「개인정보 보호법」 및 관련 법률에 따라 정보주체의 개인정보를 보호하고 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 다음과 같이 개인정보 처리방침을 수립하여 공개합니다.</p>
@@ -395,6 +448,270 @@
     <div class="addendum">
         <p>공고일자: 2026년 1월 07일<br>
             시행일자: 2026년 1월 14일</p>
+    </div>
+</div>
+<div class="privacy-wrap" data-lang-block="en" lang="en">
+    <h2>Privacy Policy</h2>
+
+    <p class="translation-note">This is an English translation provided for convenience. If there is any discrepancy between this translation and the Korean version, the Korean version shall prevail.</p>
+
+    <p>YOULABS Inc. (the “Company”) establishes and discloses this Privacy Policy as follows in order to protect the personal information of data subjects in accordance with the Personal Information Protection Act and related laws, and to handle related grievances promptly and smoothly.</p>
+    <p>The table of contents of this Privacy Policy is as follows. Click an item to go to the corresponding section.</p>
+
+    <div class="toc">
+        <ul>
+            <li><a href="#en-article1">1. Collection and Use of Personal Information</a></li>
+            <li><a href="#en-article2">2. Processing and Retention Period of Personal Information</a></li>
+            <li><a href="#en-article3">3. Provision of Personal Information to Third Parties</a></li>
+            <li><a href="#en-article4">4. Overseas Transfer of Personal Information</a></li>
+            <li><a href="#en-article5">5. Destruction of Personal Information</a></li>
+            <li><a href="#en-article6">6. Rights of Users and Legal Representatives and How to Exercise Them</a></li>
+            <li><a href="#en-article7">7. Security Measures for Personal Information</a></li>
+            <li><a href="#en-article8">8. Installation, Operation, and Refusal of Automatic Collection Devices</a></li>
+            <li><a href="#en-article9">9. Chief Privacy Officer and Person in Charge</a></li>
+            <li><a href="#en-article10">10. Remedies for Infringement of Rights</a></li>
+            <li><a href="#en-article11">11. Voluntary Measures</a></li>
+            <li><a href="#en-article12">12. Changes to the Privacy Policy</a></li>
+        </ul>
+    </div>
+
+    <h3 id="en-article1">1. Collection and Use of Personal Information</h3>
+    <h4>(1) Personal Information Items Processed with the Consent of the Data Subject</h4>
+    <p>The Company processes the following personal information items with the consent of the data subject pursuant to Article 15 (1) 1 and Article 22 (1) 7 of the Personal Information Protection Act.</p>
+    <div class="table-scroll">
+    <table>
+        <colgroup>
+            <col style="width: 10%;">
+            <col style="width: 15%;">
+            <col style="width: 25%;">
+            <col style="width: 30%;">
+            <col style="width: 20%;">
+        </colgroup>
+        <thead>
+        <tr>
+            <th>Category</th>
+            <th>When Collected</th>
+            <th>Purpose of Collection and Use</th>
+            <th>Items Collected</th>
+            <th>Retention and Use Period</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td rowspan="3" style="text-align:center;">Required</td>
+            <td>Upon sign-up</td>
+            <td>Provision of membership services</td>
+            <td>
+                [Apple ID] Name, email<br>
+                [Google ID] Name, email
+            </td>
+            <td>Until membership withdrawal</td>
+        </tr>
+        <tr>
+            <td>Upon payment for points</td>
+            <td>Management of payment history</td>
+            <td>Payment date and time, payment method, payment store, payment amount, currency, payment IP</td>
+            <td>As required by applicable laws (5 years)</td>
+        </tr>
+        <tr>
+            <td>Help (1:1 inquiry)</td>
+            <td>Customer support service</td>
+            <td>
+                [Required] Payment method, payment information (Google/Apple payment information, mobile phone number, card company name, etc.)
+            </td>
+            <td>3 years (dispute resolution)</td>
+        </tr>
+        <tr>
+            <td rowspan="3" style="text-align:center;">Optional</td>
+            <td>Upon consent to receive marketing</td>
+            <td>Sending marketing information</td>
+            <td>Device information</td>
+            <td>Until membership withdrawal or withdrawal of consent</td>
+        </tr>
+        <tr>
+            <td>Upon sign-up</td>
+            <td>New service development, customized services, statistics</td>
+            <td>Nickname</td>
+            <td>Until membership withdrawal</td>
+        </tr>
+        <tr>
+            <td>Help (1:1 inquiry)</td>
+            <td>Customer support service</td>
+            <td>Photos, information entered by the user when writing an inquiry</td>
+            <td>3 years</td>
+        </tr>
+        </tbody>
+    </table>
+    </div>
+
+    <h4>(2) Personal Information Items Processed without the Consent of the Data Subject</h4>
+    <p>The Company does not process any personal information without the consent of the data subject. If this changes in the future, the Company will revise this Privacy Policy and give notice.</p>
+
+    <h4>(3) Information Generated in the Course of Using the Service</h4>
+    <p>The Company collects the following information generated in the course of using the service for purposes such as preparing statistics.</p>
+    <div class="table-scroll">
+    <table>
+        <thead>
+        <tr>
+            <th>Category</th>
+            <th>When Collected</th>
+            <th>Purpose of Collection and Use</th>
+            <th>Items Collected</th>
+            <th>Retention and Use Period</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td style="text-align:center;">Generated information</td>
+            <td>Upon sign-up or use of the service</td>
+            <td>Preparation of statistics and data analysis, user identification, provision of partner services such as the free charging station</td>
+            <td>Cookies, service usage records (date and time of visit, IP, country of access), device information (unique device identifier, OS version, Advertising ID/IDFA), country, random user identification code</td>
+            <td>Until membership withdrawal</td>
+        </tr>
+        </tbody>
+    </table>
+    </div>
+
+    <h3 id="en-article2">2. Processing and Retention Period of Personal Information</h3>
+    <p>(1) The Company processes and retains personal information within the retention and use period for personal information, or within the retention and use period consented to by the data subject at the time the personal information was collected.</p>
+    <p>(2) However, in the following cases where personal information must be retained under relevant laws, the Company retains the personal information until the end of the retention period. In addition, if a legal dispute arises from a violation of relevant laws, the information is retained until the related investigation is concluded.</p>
+
+    <div class="table-scroll">
+    <table>
+        <thead>
+        <tr>
+            <th>Legal Basis</th>
+            <th>Information Retained</th>
+            <th>Retention Period</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td rowspan="4" style="text-align:center;">Act on the Consumer Protection<br>in Electronic Commerce</td>
+            <td>Records on labeling and advertising</td>
+            <td style="text-align:center;">6 months</td>
+        </tr>
+        <tr>
+            <td>Records on contracts or withdrawal of offers, etc.</td>
+            <td style="text-align:center;">5 years</td>
+        </tr>
+        <tr>
+            <td>Records on payment and the supply of goods, etc.</td>
+            <td style="text-align:center;">5 years</td>
+        </tr>
+        <tr>
+            <td>Records on consumer complaints or dispute handling</td>
+            <td style="text-align:center;">3 years</td>
+        </tr>
+        <tr>
+            <td style="text-align:center;">Protection of Communications Secrets Act</td>
+            <td>Login records</td>
+            <td style="text-align:center;">3 months</td>
+        </tr>
+        </tbody>
+    </table>
+    </div>
+
+    <p>(3) To prevent fraudulent use of the service and re-registration, the Company retains for one year the email information of users who have been subject to service use restrictions under the Terms of Service.</p>
+    <p>(4) The Company collects personal information in the following ways.</p>
+    <ul class="sub-clause-list">
+        <li>- When a user consents to the collection of personal information and enters the information directly during sign-up or while using the service</li>
+        <li>- When a member provides personal information via web pages, email, fax, telephone, etc. during a consultation through the Customer Center</li>
+        <li>- When a member participates in an offline event or promotion and provides personal information</li>
+        <li>- When personal information is received from partner services, organizations, etc.</li>
+    </ul>
+
+    <h3 id="en-article3">3. Provision of Personal Information to Third Parties</h3>
+    <p>(1) In principle, the Company does not provide personal information to outside parties without the user's consent.</p>
+
+    <h3 id="en-article4">4. Overseas Transfer of Personal Information</h3>
+    <p>(1) Pursuant to Article 28-8 (1) 1 (consent of the data subject) and 3 (conclusion and performance of a contract) of the Personal Information Protection Act, the Company provides and entrusts personal information collected from users overseas as set out below. Users may refuse the overseas transfer of their personal information, and if a user refuses consent, the Company will exclude that user's personal information from the overseas transfer. <strong>However, in this case, the use of overseas platform services (such as cloud servers) may be restricted.</strong></p>
+    <p>(2) When logging in to the platform operated by the Company, users may choose whether to consent through the “Notice of Consent to Provision of Personal Information to Overseas Third Parties” pop-up, on the first occasion only. If a user later wishes to refuse consent or withdraw existing consent, the user may make a request through the Customer Center (youlabsdev@gmail.com).</p>
+    <p>(3) The Company securely stores data through <strong>Amazon.com, Inc.</strong> If a user refuses the transfer of personal information to Amazon.com, Inc., the user cannot use the service. Users who do not want their personal information to be transferred may withdraw their membership or make a request through the Customer Center (youlabsdev@gmail.com).</p>
+
+    <h3 id="en-article5">5. Destruction of Personal Information</h3>
+    <p>(1) In principle, when a user's personal information is no longer needed, such as upon membership withdrawal, expiration of the retention period, or achievement of the purpose of processing, the Company destroys the personal information without delay. However, where separate consent to retain the personal information has been obtained from the user, or where laws impose an obligation to retain information for a certain period, the Company securely retains the personal information for that period.</p>
+    <p>(2) In the case of the separate consent referred to in the preceding paragraph, or where laws impose an obligation to retain information for a certain period, the personal information is securely kept separately for that period. Personal information kept separately in this way is not used for any other purpose unless required by law.</p>
+    <p>(3) The Company establishes a destruction plan for personal information that must be destroyed and destroys it accordingly. The Company selects the personal information for which a reason for destruction has arisen and destroys it with the approval of the Company's Chief Privacy Officer. The Company destroys personal information for which the purpose of collection and use has been achieved, such as upon membership withdrawal, termination of the service, or expiration of the retention period consented to by the user, in a manner that makes reproduction impossible. Personal information in the form of electronic files is securely deleted using technical methods so that it cannot be recovered or reproduced, and printed materials and the like are destroyed by shredding, incineration, or similar methods; after destruction, a certificate of destruction is prepared.</p>
+
+    <h3 id="en-article6">6. Rights of Users and Legal Representatives and How to Exercise Them</h3>
+    <p>(1) Users may at any time exercise their rights against the Company, such as requesting access to, correction, deletion, or suspension of processing of their personal information and withdrawal of consent, and refusing or requesting an explanation of automated decisions.</p>
+    <p>(2) Rights may be exercised by making a request to the Customer Center (youlabsdev@gmail.com), and also by the methods below. Procedures such as identity verification may be carried out for this purpose.</p>
+    <ul class="sub-clause-list">
+        <li>- Access to and correction of personal information can be requested via ‘Menu > Settings > Account Management’ in the mobile app, via ‘Menu > My Info > Account Management’ on the web, or by email to the Chief Privacy Officer and the person in charge</li>
+        <li>- Users may withdraw their consent to the collection and use of personal information at any time through ‘Membership Withdrawal’, etc.: in the mobile app, ‘Menu > Settings > Account Management > Delete Account’; on the web, ‘Menu > My Info > Delete Account’</li>
+    </ul>
+    <p>(3) If a user requests correction of an error in personal information, the Company will not use or provide the personal information until the correction is completed. In addition, if incorrect personal information has already been provided to a third party, the Company will promptly notify the third party of the result of the correction so that the correction can be made.</p>
+    <p>(4) The Company does not collect personal information of children under the age of 14.</p>
+
+    <h3 id="en-article7">7. Matters Concerning Measures to Ensure the Security of Personal Information</h3>
+    <p>The Company does its best to manage users' personal information securely and protects personal information at or above the level required by the Personal Information Protection Act and the Act on Promotion of Information and Communications Network Utilization and Information Protection.</p>
+    <p><strong>(1) Administrative Measures</strong></p>
+    <ul class="sub-clause-list">
+        <li>- The Company keeps the number of employees who process personal information to a minimum and emphasizes compliance with laws and internal policies through regular training for personal information handlers and ad hoc training and campaigns for all executives and employees. The Company operates a department dedicated to personal information protection, checks the implementation of the Privacy Policy and compliance by the persons in charge, and does its best to resolve and correct any problems immediately when they are found.</li>
+    </ul>
+    <p><strong>(2) Technical Measures</strong></p>
+    <ul class="sub-clause-list">
+        <li>- To prevent members' personal information from being leaked or damaged by hacking, computer viruses, etc., the Company installs its systems in areas where access from outside is controlled. The Company backs up data regularly in preparation for damage to personal information and uses up-to-date antivirus programs to prevent users' personal information or data from being leaked or damaged. Personal information is securely transmitted and received over the network through encrypted communication, etc.</li>
+        <li>- User passwords are protected with one-way encryption, and unique identification information, account numbers, card numbers, etc. are stored in encrypted form when collected.</li>
+    </ul>
+
+    <h3 id="en-article8">8. Installation, Operation, and Refusal of Automatic Personal Information Collection Devices</h3>
+    <p>(1) To provide customized services tailored to users, the Company uses 'cookies', which store users' information and retrieve it from time to time. Cookies are small pieces of information sent by the server (HTTP) used to operate a website to the user's computer browser, and may also be stored on the hard disk of the user's PC.</p>
+    <p>(2) Users have a choice regarding the installation of cookies. Accordingly, customers may, by setting options in their web browser, allow all cookies, be asked for confirmation each time a cookie is stored, or refuse the storage of all cookies. The setting methods are as follows.</p>
+    <ul class="clause-list">
+        <li>(a) How to allow/block cookies in web browsers
+            <ul class="sub-clause-list">
+                <li>- Chrome: Web browser Settings > Privacy and security > Delete browsing data</li>
+                <li>- Edge: Web browser Settings > Cookies and site permissions > Manage and delete cookies and site data</li>
+            </ul>
+        </li>
+        <li>(b) How to allow/block cookies in mobile browsers
+            <ul class="sub-clause-list">
+                <li>- Chrome: Mobile browser Settings > Privacy and security > Delete browsing data</li>
+                <li>- Safari: Mobile device Settings > Safari > Advanced > Block All Cookies</li>
+                <li>- Samsung Internet: Mobile browser Settings > Browsing data > Delete browsing data</li>
+            </ul>
+        </li>
+    </ul>
+    <p>(3) To provide better services to users, the Company uses Google Analytics, a web analytics tool provided by Google. Users may opt out of Google Analytics by installing the Google Analytics opt-out browser add-on (<a href="https://tools.google.com/dlpage/gaoptout" target="_blank">https://tools.google.com/dlpage/gaoptout</a>) or by refusing cookies in their settings.</p>
+
+    <h3 id="en-article9">9. Information on the Chief Privacy Officer and Person in Charge</h3>
+    <p>(1) The Company has designated the Chief Privacy Officer and the person in charge as follows to handle users' inquiries, complaints, and other matters regarding personal information.</p>
+    <p>(2) Users may direct all inquiries, complaints, requests for remedies for damage, and other matters related to personal information protection arising from the use of the Company's services to the Chief Privacy Officer and the responsible department. The Company will respond to and handle inquiries from data subjects without delay.</p>
+
+    <div class="contact-box">
+        <strong>Chief Privacy Officer</strong><br>
+        - Name: Kang Seong-min<br>
+        - Department: CS<br>
+        - Phone: 070-7537-1338<br>
+        - Email: <a href="mailto:youlabsdev@gmail.com">youlabsdev@gmail.com</a>
+    </div>
+
+    <h3 id="en-article10">10. Remedies for Infringement of Users' Rights and Interests</h3>
+    <p>(1) To obtain remedies for infringement of personal information, users may apply for dispute resolution, consultation, etc. to the Personal Information Dispute Mediation Committee, the Personal Information Infringement Report Center of the Korea Internet &amp; Security Agency, and others. For other reports of and consultations on personal information infringement, please contact the agencies below.</p>
+    <ul class="sub-clause-list">
+        <li>- Personal Information Dispute Mediation Committee (www.kopico.go.kr / 1833-6972, no area code)</li>
+        <li>- Personal Information Infringement Report Center (privacy.kisa.or.kr / 118, no area code)</li>
+        <li>- Cyber Investigation Division, Supreme Prosecutors' Office (www.spo.go.kr / 1301, no area code)</li>
+        <li>- Cyber Crime Reporting System (ECRM), Korean National Police Agency (ecrm.police.go.kr / 182, no area code)</li>
+    </ul>
+    <p>(2) The Company strives to guarantee users' right to self-determination over their personal information and to provide consultation and remedies for damage caused by infringement of personal information. If you need to make a report or seek consultation, please contact the department below.</p>
+    <div class="contact-box" style="margin-top: 5px; border-left-color: #555;">
+        <strong>Customer Consultation and Reports on Personal Information Protection</strong><br>
+        - Department: CS<br>
+        - Contact: 070-7537-1338, youlabsdev@gmail.com
+    </div>
+
+    <h3 id="en-article11">11. Voluntary Measures</h3>
+    <p>(1) The Company does its best to manage users' personal information securely and makes additional efforts to protect personal information beyond the security measures required by the Personal Information Protection Act.</p>
+
+    <h3 id="en-article12">12. Matters Concerning Changes to the Privacy Policy</h3>
+    <p>If there are any additions, deletions, or modifications to this Privacy Policy, the Company will give advance notice through announcements at least 7 days before the revision. However, when there is a material change to users' rights, such as a change in the items of personal information collected or the purposes of use, the Company will give notice at least 30 days in advance and may obtain users' consent again if necessary.</p>
+
+    <div class="addendum">
+        <p>Announced on: January 7, 2026<br>
+            Effective date: January 14, 2026</p>
     </div>
 </div>
 

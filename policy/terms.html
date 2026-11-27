@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-    <title>스포맨 서비스 이용약관</title>
+    <title data-en="SPOMAN Terms of Service">스포맨 서비스 이용약관</title>
 
     <link rel="icon" href="../images/icons/favicon-16x16.png" sizes="16x16" />
     <link rel="icon" href="../images/icons/favicon-32x32.png" sizes="32x32" />
@@ -116,12 +116,57 @@
         strong {
             font-weight: 600;
         }
+
+        /* 언어 전환: <html data-lang> 은 lang.js 가 정한다 */
+        html[data-lang="en"] [data-lang-block="ko"],
+        html:not([data-lang="en"]) [data-lang-block="en"],
+        html:not([data-lang]) .lang-switch {
+            display: none;
+        }
+        .lang-switch {
+            max-width: 800px;
+            margin: -8px auto 8px;
+            text-align: right;
+            font-size: 14px;
+            line-height: 1;
+        }
+        .lang-switch a {
+            display: inline-block;
+            padding: 10px 6px;
+            color: #888;
+            text-decoration: none;
+        }
+        .lang-switch a[aria-current="true"] {
+            color: #1a73e8;
+            font-weight: bold;
+        }
+        .lang-switch span {
+            color: #ccc;
+        }
+        [data-lang-block="en"] p {
+            text-align: left;
+        }
+        .translation-note {
+            font-size: 13px;
+            color: #666;
+            background-color: #f9f9f9;
+            border: 1px solid #eee;
+            border-radius: 4px;
+            padding: 10px 12px;
+            margin-bottom: 30px;
+        }
     </style>
+    <script src="lang.js"></script>
 </head>
 
 <body data-bs-spy="scroll" data-bs-target=".nav-menu">
+    <nav class="lang-switch" aria-label="언어 / Language">
+        <a href="?lang=ko" data-set-lang="ko" lang="ko">한국어</a>
+        <span aria-hidden="true">|</span>
+        <a href="?lang=en" data-set-lang="en" lang="en">English</a>
+    </nav>
     <!-- pre loader :: starts -->
-    <div class="terms-wrap">
+    <div class="terms-wrap" data-lang-block="ko">
         <h2>스포맨 서비스 이용약관</h2>
 
         <h3>제1장 총칙</h3>
@@ -535,6 +580,424 @@
 
         <div class="addendum">
             <p>※ 부칙<br>이 약관은 2026년 1월 15일부터 시행됩니다.</p>
+        </div>
+    </div>
+    <div class="terms-wrap" data-lang-block="en" lang="en">
+        <h2>SPOMAN Terms of Service</h2>
+
+        <p class="translation-note">This is an English translation provided for convenience. If there is any discrepancy between this translation and the Korean version, the Korean version shall prevail.</p>
+
+        <h3>Chapter 1 General Provisions</h3>
+
+        <h4>Article 1 Purpose</h4>
+        <p>The purpose of these Terms is to set forth the rights, obligations, and other relevant matters between the "Company" and "Members" in connection with the use of webtoons and other services (hereinafter referred to as the "Service") provided on SPOMAN (hereinafter referred to as "SPOMAN"), a digital content service platform operated by YOULABS Inc. (hereinafter referred to as the "Company").</p>
+
+        <h4>Article 2 Definitions</h4>
+        <ul class="clause-list">
+            <li>(1) The definitions of the terms used in these Terms are as follows.
+                <ul class="sub-clause-list">
+                    <li>1. "Member" means a person who has entered into a service agreement with the "Company" in accordance with these Terms and uses the "Service" provided by the "Company".</li>
+                    <li>2. "Non-member" means a person who uses the "Service" provided by the "Company" without obtaining "Member" status.</li>
+                    <li>3. "ID" means a combination of letters and numbers selected by a "Member" and approved by the "Company" for the identification of the "Member" and the "Member's" use of the "Service". Where a "Member" links an ID created in the course of using a service provided by a third-party business operator to the "Service" and uses it, such ID is included.</li>
+                    <li>4. "Password" means a combination of letters, numbers, etc. set by a "Member" to protect the "Member's" information and to verify the "Member".</li>
+                    <li>5. "Content" means content provided by the "Company" to "Members" or "Non-members" through "SPOMAN".</li>
+                    <li>6. "User Content" means writings, images, links, etc. in the form of information such as symbols and characters posted within "SPOMAN" by a "Member" in the course of using "SPOMAN".</li>
+                    <li>7. "Points" means electronic virtual currency (a means of payment) that is sold for a fee and can be exchanged for services or content provided for a fee within "SPOMAN".</li>
+                    <li>8. "Free Points" means electronic virtual currency (a means of payment) that can be exchanged for services or content provided for a fee within "SPOMAN", that is sold for a fee or granted free of charge, and whose period of use is shorter than that of "Points".</li>
+                </ul>
+            </li>
+            <li>(2) Terms not defined in this Article shall be governed by the relevant laws and regulations, notices, the "Company's" service policies, etc., and matters not provided for therein shall be governed by general commercial practice.</li>
+        </ul>
+
+        <h4>Article 3 Posting, Effect, and Amendment of the Terms</h4>
+        <ul class="clause-list">
+            <li>(1) The "Company" shall post the contents of these Terms on the initial screen of the Service or a screen linked thereto so that "Members" can be aware of them. In this case, important matters among the contents of these Terms, such as the suspension of the "Service", withdrawal of an offer (cancellation), refunds, rescission or termination of the agreement, and the "Company's" disclaimers, shall be clearly indicated in bold text, colors, symbols, etc., or presented through a separate linked screen, etc., so that "Members" can easily understand them.</li>
+            <li>(2) The "Company" may amend these Terms to the extent that it does not violate relevant laws and regulations such as the [Act on Promotion of Information and Communications Network Utilization and Information Protection], the [Act on the Consumer Protection in Electronic Commerce], the [Act on the Regulation of Terms and Conditions], the [Content Industry Promotion Act], and the [Compliance with the National Sports Promotion Act].</li>
+            <li>(3) When the "Company" amends these Terms, it shall specify the effective date, the details of the amendment, the reasons for the amendment, etc., and notify "Members" by posting them on the "SPOMAN" website or a screen linked thereto from at least 7 days before the effective date. However, if the changes are unfavorable to "Members" or concern material matters, the "Company" shall give notice in the same manner as above at least 30 days before the effective date and shall notify "Members" by the method set forth in Paragraph (1) of Article 10.</li>
+            <li>(4) When the "Company" amends these Terms, it shall, after giving notice of the amended Terms, confirm whether "Members" consent to the amended Terms. When giving the notice or notification under Paragraph (3) in connection with the amendment of these Terms, the "Company" may also give notice or notification that a "Member" may be deemed to have consented if the "Member" does not express consent or refusal regarding the amended Terms, and in this case, if the "Member" does not express refusal by the effective date of the amended Terms, the "Member" shall be deemed to have consented to the amended Terms. If a "Member" does not consent to the amended Terms, the "Company" or the "Member" may terminate the service agreement under these Terms.</li>
+        </ul>
+
+        <h4>Article 4 Rules Other Than These Terms</h4>
+        <p>Matters not provided for in these Terms and the interpretation of these Terms shall be governed by relevant laws and regulations such as the [Act on Promotion of Information and Communications Network Utilization and Information Protection], the [Act on the Consumer Protection in Electronic Commerce], the [Act on the Regulation of Terms and Conditions], the [Content Industry Promotion Act], and the [Compliance with the National Sports Promotion Act], or by commercial practice.</p>
+
+        <h4>Article 5 Provision of Company Information, etc.</h4>
+        <p>The "Company" shall post the following items on the "SPOMAN" website (in the case of the application, on the initial screen of the service or a linked screen) so that users can easily find them. However, the contents of the Privacy Policy and these Terms may be made available through a linked screen.</p>
+        <ul class="sub-clause-list">
+            <li>1. Trade name and name of the representative</li>
+            <li>2. Business address and email address</li>
+            <li>3. Telephone number</li>
+            <li>4. Business registration number and mail-order business report number</li>
+            <li>5. Privacy Policy</li>
+            <li>6. Terms of Service</li>
+            <li>7. Customer Center</li>
+        </ul>
+
+        <h4>Article 6 Operating Policy</h4>
+        <ul class="clause-list">
+            <li>(1) The "Company" may establish separate detailed policies (regardless of title or format, such as service policies or operating policies; hereinafter referred to as the "Operating Policy") regarding matters necessary for the application of these Terms or matters delegated by these Terms within a specifically defined scope. The "Operating Policy" constitutes part of these Terms.</li>
+            <li>(2) The "Company" shall post the contents of the "Operating Policy" within "SPOMAN" so that "Members" can be aware of them.</li>
+            <li>(3) When the "Operating Policy" is amended, the procedure in Paragraph (3) of Article 3 shall apply. However, if the amendment of the "Operating Policy" falls under any of the following items, the "Company" shall give prior notice by the method set forth in Paragraph (2) of this Article.
+                <ul class="sub-clause-list">
+                    <li>1. Where matters delegated by these Terms within a specifically defined scope are amended</li>
+                    <li>2. Where matters unrelated to the rights and obligations of "Members" are amended</li>
+                    <li>3. Where the contents of the "Operating Policy" are not fundamentally different from those set forth in these Terms and the Operating Policy is amended within a scope foreseeable by "Members"</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h3>Chapter 2 Conclusion of the Service Agreement and Management of Personal Information</h3>
+
+        <h4>Article 7 Membership Registration</h4>
+        <ul class="clause-list">
+            <li>(1) The service agreement under these Terms is concluded when a person who wishes to become a "Member" (hereinafter referred to as an "Applicant") consents to the contents of these Terms, applies for use of the service, and the "Company" accepts the application.</li>
+            <li>(2) In principle, the "Company" shall accept an "Applicant's" application. However, the "Company" may refuse to accept an application for use that falls under any of the following items.
+                <ul class="sub-clause-list">
+                    <li>1. Where the "Applicant" has previously lost membership status under these Terms; provided, however, that this shall not apply if the Applicant obtains the Company's approval for re-registration.</li>
+                    <li>2. Where the registration information contains false information, omissions, or errors</li>
+                    <li>3. Where a child under the age of 14 applies for registration</li>
+                    <li>4. Where the application is made for the purpose of undermining public peace and order or good morals</li>
+                    <li>5. Where the Applicant intends to use "SPOMAN" for improper purposes</li>
+                    <li>6. Where the Applicant intends to use "SPOMAN" for the purpose of seeking profit</li>
+                    <li>7. Where it is confirmed that the application for use is contrary to these Terms or is illegal or unjust</li>
+                    <li>8. Where acceptance is otherwise deemed inappropriate for reasons equivalent to those in the preceding items</li>
+                </ul>
+            </li>
+            <li>(3) The service agreement under these Terms is formed at the time the "Company" indicates the completion of "Member" registration in the application process.</li>
+            <li>(4) The "Company" may withhold acceptance until the cause is resolved in any of the following cases.
+                <ul class="sub-clause-list">
+                    <li>1. Where the "Company" lacks spare facility capacity or there is a technical failure</li>
+                    <li>2. Where a failure occurs in the service or in payment methods, etc.</li>
+                    <li>3. Where acceptance is otherwise deemed inappropriate for reasons equivalent to those in the preceding items</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h4>Article 8 Protection of Personal Information</h4>
+        <ul class="clause-list">
+            <li>(1) The "Company" shall endeavor to protect "Members'" personal information as prescribed by relevant laws and regulations, and the protection and use of personal information shall be governed by relevant laws and regulations and the "Company's" Privacy Policy. However, the "Company's" Privacy Policy does not apply to third-party services linked to "SPOMAN" other than the "Service" provided by the "Company".</li>
+            <li>(2) The "Company" shall not provide a "Member's" personal information to others without the Member's consent, except where requested by relevant government agencies, courts, investigative agencies, etc. under relevant laws and regulations.</li>
+            <li>(3) The "Company" shall not be liable for damages arising from the leakage of personal information for reasons attributable to the "Member".</li>
+            <li>(4) The "Company" may destroy or separately store personal information to protect "Members'" personal information as prescribed by relevant laws and regulations.</li>
+        </ul>
+
+        <h4>Article 9 Member Information, Account Management, and Security</h4>
+        <ul class="clause-list">
+            <li>(1) If there are any changes to the information registered at the time of membership registration, a "Member" shall promptly notify the "Company" of such changes by means such as modifying the member information.</li>
+            <li>(2) A "Member" shall not share or transfer information such as the "ID" or "Password" to a third party. A "Member" is responsible for keeping his or her information confidential and is responsible for the use of information such as the "ID" or "Password".</li>
+            <li>(3) If a "Member" becomes aware of or suspects the loss, leakage, theft, etc. of information such as the "ID" or "Password", the "Member" shall immediately notify the "Company" and take measures to prevent unauthorized use of the information.</li>
+            <li>(4) The "Company" shall not be liable for damages from misuse, theft, etc. arising from reasons attributable to the "Member", such as the "Member's" negligence in managing the "ID" or "Password" or sharing the "ID" or "Password". The same applies where the "Member" does not follow the necessary measures guided by the "Company" after the "Company" has received the "Member's" report.</li>
+        </ul>
+
+        <h4>Article 10 Notices to Members</h4>
+        <ul class="clause-list">
+            <li>(1) When the "Company" gives notice to a "Member", it shall do so to the email address, etc. registered by the "Member".</li>
+            <li>(2) When the "Company" gives notice to all "Members", it may substitute the notice under Paragraph (1) by posting it within "SPOMAN" for 7 days or more or by presenting a pop-up screen, etc.</li>
+        </ul>
+
+        <h3>Chapter 3 Obligations of the Parties</h3>
+
+        <h4>Article 11 Obligations of the Company</h4>
+        <ul class="clause-list">
+            <li>(1) The "Company" shall exercise its rights and perform its obligations under relevant laws and regulations and these Terms faithfully and in good faith.</li>
+            <li>(2) The "Company" shall have a security system in place to protect personal information so that "Members" can use "SPOMAN" safely, and shall disclose and comply with its Privacy Policy. The "Company" shall ensure that "Members'" personal information is not disclosed or provided to third parties, except as provided in these Terms and the Privacy Policy, as prescribed by law, or where the separate consent of the "Member" is obtained.</li>
+            <li>(3) The "Company" shall have the personnel and systems necessary to appropriately handle "Members'" complaints or requests for remedies for damages arising in connection with the use of "SPOMAN".</li>
+            <li>(4) If an opinion or complaint raised by a "Member" in connection with the use of "SPOMAN" is recognized as justified, the "Company" shall handle it. The "Company" shall inform the "Member" of the handling process and results regarding the opinion or complaint raised by the "Member" through bulletin boards, email, or other available means of contact.</li>
+            <li>(5) The "Company" shall endeavor to provide the "Service" continuously and stably, and if a failure, etc. occurs in the course of improving the "Service", it shall make its best efforts to resolve it without delay unless there are unavoidable reasons such as natural disasters, emergencies, or failures or defects that cannot be resolved with current technology.</li>
+        </ul>
+
+        <h4>Article 12 Obligations of Members</h4>
+        <ul class="clause-list">
+            <li>(1) A "Member" shall not engage in any of the acts set forth in the following items.
+                <ul class="sub-clause-list">
+                    <li>1. Interfering with the provision of the "Service" or using the "Service" by methods other than those determined by the "Company"</li>
+                    <li>2. Collecting or providing the personal information of other "Members" or "Non-members" without authorization, or using it for commercial purposes</li>
+                    <li>3. Sending or posting information that violates public order and good morals or laws, such as obscene information</li>
+                    <li>4. Copying, leaking, disassembling, or modifying "Content" by methods such as reverse engineering or source code extraction</li>
+                    <li>5. Neutralizing the protective measures applied by the "Company" to "Content"</li>
+                    <li>6. Violating laws, court judgments, decisions, or orders, or legally binding measures issued by administrative agencies</li>
+                    <li>7. Acts that are likely to undermine public order or good morals</li>
+                    <li>8. Infringing the intellectual property rights such as copyrights, trademark rights, and patent rights, the rights of reputation, the rights of privacy, or other legal or contractual rights of the Company or third parties</li>
+                    <li>9. Sending identical or similar messages to an unspecified large number of users regardless of the normal use of the "Service"</li>
+                    <li>10. Exchanging "Content" or "Points" for cash, property, or other economic benefits</li>
+                    <li>11. Transmitting information for sales, publicity, advertising, solicitation, or other commercial purposes</li>
+                    <li>12. Using "Content" in violation of the usage ratings determined by the "Company"</li>
+                    <li>13. Using another person's payment method or email address without permission</li>
+                    <li>14. Violating these Terms, the Operating Policy, or other terms of use</li>
+                </ul>
+            </li>
+            <li>(2) A "Member" shall comply with the precautions or notices announced by the "Company" in connection with the use of the "Service" and with the matters guided during use.</li>
+        </ul>
+
+        <h3>Chapter 4 Use of the Service</h3>
+
+        <h4>Article 13 Classification of Services and Content</h4>
+        <ul class="clause-list">
+            <li>(1) "SPOMAN" is divided into "Services" that can be used only by those holding "Member" status and "Services" that can be used even as a non-member. For "Services" available only to "Members", the "Company" may request the relevant user to prove "Member" status or to register as a "Member".</li>
+            <li>(2) "Content" provided by the "Company" on "SPOMAN" is divided into "Content" provided free of charge (hereinafter "Free Content") and "Content" provided for a fee (hereinafter "Paid Content"). "Paid Content" provided on "SPOMAN" can be used with the electronic means of payment used within "SPOMAN".</li>
+        </ul>
+
+        <h4>Article 14 Provision of the Service</h4>
+        <ul class="clause-list">
+            <li>(1) The "Company" shall allow a "Member" who has concluded a service agreement under these Terms to use the "Service" immediately. However, for some "Services", the "Company" may provide the "Service" from a designated date as needed by the "Company". In principle, the "Service" is provided 24 hours a day, year-round.</li>
+            <li>(2) When providing the "Service" to "Members", the "Company" may provide other additional "Services", including the "Service" set forth in these Terms.</li>
+            <li>(3) When using the "Service" provided by the "Company", data usage fees (or internet line usage fees) may be incurred depending on the device used by the "Member" and the wired/wireless internet plan. In this regard, the "Company" shall not bear separate responsibility for data usage fees, etc. charged to the "Member", and recommends using the "Service" provided by the "Company" by methods that do not incur separate data usage fees, such as Wi-Fi.</li>
+            <li>(4) The "Company" may modify or change all or part of the "Service" it provides for operational or technical needs, and may suspend the provision of all or part of the "Service" in any of the following cases.
+                <ul class="sub-clause-list">
+                    <li>1. Where necessary to modify the contents of "Content" or the "Service" of "SPOMAN"</li>
+                    <li>2. Where the provision of all or part of the "Service" must be suspended due to the expansion, repair, etc. of facilities</li>
+                    <li>3. Where it is difficult to provide the "Service" normally due to power outages, facility failures, or a surge in usage</li>
+                    <li>4. Where necessary to respond to electronic intrusion incidents, communication accidents, or service instability</li>
+                    <li>5. Where it is difficult to provide all or part of the "Service" for reasons not attributable to the "Company", such as war, natural disasters, disturbances, riots, or line failures of key telecommunications business operators (including, in addition to line failures, the suspension of all or part of communication services due to such operators' internal policies, etc.)</li>
+                </ul>
+            </li>
+            <li>(5) When the "Company" must temporarily suspend the "Service" provided to "Members", it shall notify "Members" in advance of the reason for and the period of the suspension. However, if prior notice cannot be given because a failure occurs in the "Service" due to sudden technical reasons or because of line failures of key telecommunications business operators, etc., the "Company" shall endeavor to inform "Members" of the details without delay as far as possible.</li>
+            <li>(6) The "Company" may modify, suspend, or change all or part of the "Service" provided to "Members" free of charge according to the "Company's" policies and operational needs, and shall not pay separate compensation to "Members" for this unless otherwise specially provided by law.</li>
+            <li>(7) Where it is difficult for the "Company" to continue the "Service" due to the discontinuation of business following a business transfer, division, merger, etc., or the deterioration of the profitability of the "Service", etc., the "Company" may permanently terminate the provision of all or part of the "Service" of "SPOMAN". In this case, the "Company" shall individually notify "Members" of the termination of the "Service" by the method set forth in Paragraph (1) of Article 10 at least 30 days before the termination date of the "Service", and shall also post a separate notice within "SPOMAN". In this case, the "Company" shall refund unused "Points" or "Points" with a remaining period of use in accordance with Article 28.</li>
+        </ul>
+
+        <h4>Article 15 Restrictions on Use of the Service</h4>
+        <ul class="clause-list">
+            <li>(1) A "Member" shall not engage in acts that violate the "Member's" obligations under Article 12, and if a "Member" engages in such acts, the "Company" may take restrictive measures, including restricting the "Member's" use of the "Service", deleting related information (posts, photos, videos, etc.), and other measures, according to the classification in the following items. The "Company" may establish and operate a separate "Operating Policy" in connection with this Paragraph.
+                <ul class="sub-clause-list">
+                    <li>1. Account restriction: restricting the use of the "Member's" "ID" for a certain period or permanently</li>
+                    <li>2. Member restriction: restricting the "Member's" use of the "Service" for a certain period or permanently</li>
+                </ul>
+            </li>
+            <li>(2) If the restriction on use under Paragraph (1) is justified, the "Company" shall not compensate for damages suffered by the "Member" due to the restriction, and the "Member" may receive a refund for the "Points" held in accordance with Article 28.</li>
+            <li>(3) The "Company" may suspend the use of the "Service" by a "Member's" "ID" until the investigation of any of the following reasons is completed.
+                <ul class="sub-clause-list">
+                    <li>1. Where a report is received that the "ID" has been hacked or stolen</li>
+                    <li>2. Where the Member is suspected of being a violator of law</li>
+                    <li>3. Where provisional measures on the use of the "Service" are otherwise necessary for reasons equivalent to those in the preceding items</li>
+                </ul>
+            </li>
+            <li>(4) After the investigation under Paragraph (3) is completed, if it is confirmed that the suspension of the use of the "Service" is not attributable to the "Member", the "Company" shall extend the "Member's" usage time by the period of the suspension or compensate the "Member" with the equivalent "Points" or "Free Points", etc. However, this shall not apply in cases falling under the reasons in the items of Paragraph (3).</li>
+        </ul>
+
+        <h4>Article 16 Payment for the Use of Content</h4>
+        <p>To use "Content", the usage fee must be paid with the electronic means of payment that can be used within "SPOMAN" or by the method determined by the "Company". The electronic means of payment that can be used within "SPOMAN" are classified into "Points" and "Free Points".</p>
+
+        <h4>Article 17 Top-Up of Points</h4>
+        <ul class="clause-list">
+            <li>(1) A "Member" may acquire "Points" or "Free Points" by paying the price determined by the "Company". The "Company" shall post the purchase method, purchase units, payment methods, etc. for "Points" within "SPOMAN".</li>
+            <li>(2) The "Company" may sell "Points" or "Free Points" by the following methods, and the sales methods may be changed or added to.
+                <ul class="sub-clause-list">
+                    <li>1. Single-purchase product: a product that grants different amounts of "Points" or "Free Points" depending on the amount paid by the "Member"</li>
+                </ul>
+            </li>
+            <li>(3) When a "Member" purchases a recurring payment product set forth in Item 3 of Paragraph (2) of this Article, the following items shall apply preferentially.
+                <ul class="sub-clause-list">
+                    <li>1. When a "Member" purchases a recurring payment product, payment for the recurring payment product shall be made automatically on a set date each month unless the "Member" expresses an intention to withdraw, indicating that the "Member" will no longer use the product.</li>
+                    <li>2. Unless the "Member" expresses an intention to withdraw, the "Company" shall grant "Points" and other additional rewards according to the conditions indicated/advertised to the "Member" at the time the "Member" decided to purchase the recurring payment product.</li>
+                    <li>3. If a "Member" will no longer use a recurring payment product, the "Member" shall express the intention to discontinue the use of the recurring payment product to the "Company" or to the third party that provides the payment service for the recurring payment product. The "Company" shall separately indicate and guide, by payment type and method of the recurring payment product, the business operator to whom the intention to discontinue use must be expressed.</li>
+                    <li>4. The expression of intention to discontinue use under the preceding Item shall not be deemed an expression of intention to withdraw the offer to purchase a "Points" product from the "Company". The expression of intention under the preceding Item has only the effect of giving notice of the discontinuation of recurring payments that may occur after the date of the expression, and matters related to the withdrawal of an offer, refunds, etc. of "Points" granted through recurring payments shall be governed by what the "Company" separately announces.</li>
+                    <li>5. Other matters not provided for in this Paragraph shall be governed by the other provisions of these Terms.</li>
+                </ul>
+            </li>
+            <li>(4) No separate interest income shall accrue on "Points" or "Free Points" purchased or received by a "Member".</li>
+            <li>(5) Payment for the purchase of "Points" or "Free Points" may be made by whichever of the following methods the "Company" provides.
+                <ul class="sub-clause-list">
+                    <li>1. Bank transfer</li>
+                    <li>2. Credit card payment</li>
+                    <li>3. Telephone or mobile phone payment</li>
+                    <li>4. Gift certificate payment</li>
+                    <li>5. Payment by electronic money</li>
+                    <li>6. Other payment methods provided by the "Company"</li>
+                </ul>
+            </li>
+            <li>(6) When purchasing "Points" or "Free Points", if a "Member" pays the purchase price of "Points" in a foreign currency, the amount actually charged to the "Member" may differ from the amount the "Member" expected to pay the "Company" at the time of purchase due to exchange rate fluctuations, etc.</li>
+        </ul>
+
+        <h4>Article 18 Granting of Free Points, etc.</h4>
+        <ul class="clause-list">
+            <li>(1) The "Company" may grant "Free Points" (hereinafter collectively referred to as "Free Points") to users free of charge through events, campaigns, promotions, etc., and the specific conditions shall be guided through the "Service" screen at the time of granting.</li>
+            <li>(2) "Free Points" granted free of charge by the "Company" to "Members" can be used only within the validity period and shall expire when the validity period has passed. "Free Points" granted free of charge are non-refundable.</li>
+            <li>(3) The "Company" may restrict the method or scope of use of "Free Points", and the specific details shall be guided through the "Service" screen.</li>
+            <li>(4) The "Company" may change the validity period of "Free Points" granted free of charge to "Members". In this case, the "Company" shall individually notify "Members" of the change in the validity period of "Free Points" by the method set forth in Paragraph (1) of Article 10 at least 30 days in advance, and shall also post a separate notice within "SPOMAN".</li>
+            <li>(5) The "Company" may terminate the "Service" for "Free Points". In this case, Paragraph (7) of Article 14 shall apply mutatis mutandis, and "Free Points, etc." not used by the termination date of the "Service" announced in advance shall expire.</li>
+        </ul>
+
+        <h4>Article 19 Precautions Regarding Points, Free Points, etc.</h4>
+        <ul class="clause-list">
+            <li>(1) "Points" and "Free Points" provided by the "Company" cannot be exchanged for cash, property, or anything else with economic value, other than for use of the "Company's" "Service". "Points" and "Free Points" can be held and used on a per-account basis, and even if a user holds multiple accounts, "Points" and "Free Points" cannot be linked or combined between accounts.</li>
+            <li>(2) In principle, "Points" and "Free Points" are used in the order of "Free Points" granted free of charge, "Free Points" purchased for a fee, and "Points" purchased for a fee, and among "Free Points" or "Points" of the same type, those whose validity period expires first are used first.</li>
+            <li>(3) "Points" and "Free Points" can be used only on "SPOMAN" operated by the "Company". The rules regarding "Points" and "Free Points" are governed by these Terms.</li>
+        </ul>
+
+        <h4>Article 20 Provision and Use of Content</h4>
+        <ul class="clause-list">
+            <li>(1) The "Company" shall indicate on the "Content" usage screen whether the use of the "Content" is paid or free so that "Members" can easily recognize it.</li>
+            <li>(2) With respect to all "Content" provided on "SPOMAN", the "Company" grants "Members" only a right (right of use) whose sole purpose is the non-exclusive use by the "Member" himself or herself. Even for "Content" marked as "Purchase", "Sale", "Rental", etc. on screens within the "Service", the copyrights, intellectual property rights, and other rights to the "Content" itself are not transferred to the "Member", and only the right of use is granted in accordance with this Paragraph.</li>
+            <li>(3) If no separate usage period is indicated for purchased "Content", the "Content" may be used until the "Company's" "Service" is terminated. However, this shall not apply if the "Company" can no longer provide the "Content" to the "Member" due to the termination of the contract between the "Company" and the rights holder of the "Content", etc.</li>
+            <li>(4) Purchased "Content" is kept on the basis of the "ID" and can be viewed through "SPOMAN".</li>
+            <li>(5) If a "Member" deletes "Content" purchased or kept by the "Member", the relevant content cannot be restored. In addition, even if the "Member" has not personally deleted the "Content", the "Content" cannot be restored if the ID is deleted due to membership withdrawal, etc.</li>
+            <li>(6) If the contract between the "Company" and the rights holder of the "Content" regarding the "Content" ends, the "Company" shall stop selling the relevant "Content" and shall give prior notice thereof.</li>
+            <li>(7) Other matters related to the withdrawal of an offer, etc. for "Paid Content" provided by the "Company" shall be governed by Article 25.</li>
+        </ul>
+
+        <h4>Article 21 Changes to Content Usage Conditions, etc.</h4>
+        <ul class="clause-list">
+            <li>(1) The "Company" may change the usage conditions, etc. of "Content" that it has provided or provides if there is a substantial reason, such as operational or technical needs.</li>
+            <li>(2) When the "Company" changes the contents, method of use, usage time, etc. of "Content" pursuant to the preceding Paragraph, it shall post the reason for the change, the contents of the content to be changed, the date of provision, etc. within "SPOMAN" at least 7 days before the change.</li>
+            <li>(3) Notwithstanding Paragraphs (1) and (2), the "Company" may change the usage conditions, etc. of "Content" temporarily or for the long term for the promotion or sales promotion of "Content", etc., in which case Paragraph (2) shall not apply.</li>
+        </ul>
+
+        <h4>Article 22 Collection of Information and Provision of Advertisements</h4>
+        <ul class="clause-list">
+            <li>(1) The "Company" may collect and use "Members'" usage records, device information, etc. for the smooth and stable operation of the "Service" and the improvement of service quality.</li>
+            <li>(2) The "Company" may request "Members" to provide additional information for the purpose of improving the "Service" and introducing "Services" and "Content" to "Members", or where otherwise necessary in connection with the "Service" provided by the "Company". "Members" may accept or refuse this request, and when the "Company" makes this request, it shall also inform the "Member" that the "Member" may refuse the request and, if there are any disadvantages that may arise from refusing the request, of such disadvantages.</li>
+            <li>(3) The "Company" may place advertisements within "SPOMAN" in connection with the "Service", and may separately send advertising information by means such as push messages, email, and text messaging services only to "Members" who have consented to receive it. In this case, "Members" may refuse to receive advertising information at any time, and the "Company" shall not send advertising information if the "Member" refuses to receive it.</li>
+            <li>(4) Banners, links, etc. within "SPOMAN" may connect to advertisements or services provided by others, and when connected to advertisements or services provided by others, the services provided in that area are not within the "Company's" "Service" area; therefore, the "Company" does not guarantee the reliability, stability, etc. of such advertisements or services and shall not be liable for any damages to "Members" arising therefrom. However, this shall not apply if the "Company" intentionally or through gross negligence facilitated the occurrence of the damage, or failed to take measures to prevent the damage even though the occurrence of the damage was foreseeable.</li>
+        </ul>
+
+        <h4>Article 23 Ownership of Copyrights and Other Rights</h4>
+        <ul class="clause-list">
+            <li>(1) Copyrights and other intellectual property rights to "Content" or "Services" produced by the "Company" belong to the "Company".</li>
+            <li>(2) Copyrights and other intellectual property rights to "Content" not produced by the "Company" among the "Content" serviced through "SPOMAN" belong to the rights holders of the relevant "Content".</li>
+            <li>(3) Copyrights and other intellectual property rights to "User Content" posted within "SPOMAN" belong to the rights holders of the relevant "User Content".</li>
+            <li>(4) A "Member" shall not use, or allow others to use, "Content" whose rights belong to the "Company" or the rights holders of the "Content" by methods such as reproduction or transmission (including editing, publication, performance, distribution, broadcasting, and the creation of derivative works; the same applies hereinafter) without the prior consent of the "Company" or each rights holder.</li>
+            <li>(5) The "Company" shall not use "User Content" posted within "SPOMAN" for commercial purposes without the explicit consent of the "Member" who created the relevant "User Content", and the "Member" may delete such "User Content" at any time.</li>
+            <li>(6) When a "Member" registers or posts "User Content" within "SPOMAN", the "Member" consents to the "Company's" use of the relevant "User Content" under the terms set forth in the following items.
+                <ul class="sub-clause-list">
+                    <li>1. The "Company" may provide "User Content" free of charge to other "Members" using "SPOMAN" by methods such as reproduction and transmission. However, provision for commercial purposes is not permitted without obtaining prior consent.</li>
+                    <li>2. Unless the "Member" deletes the "User Content" that the "Member" registered, or requests the deletion of the relevant "User Content" by explaining the rights relationship to the "Company", the "Company" may display the "User Content" within "SPOMAN" without a separate time limit and provide it by methods such as reproduction and transmission.</li>
+                </ul>
+            </li>
+            <li>(7) The "Company" may, without prior notice, delete, move, or make unviewable "User Content" posted or registered by a "Member" if it determines that the "User Content" falls under the prohibited acts under Article 12, violates a separately established "Operating Policy", or is "User Content" whose distribution is prohibited under laws and regulations.</li>
+            <li>(8) If "User Content" posted by a "Member" contains content that violates relevant laws and regulations, the rights holder may request the suspension of posting, deletion, etc. of the relevant post in accordance with the procedures set forth in laws and regulations, and the "Company" shall take measures in accordance with relevant laws and regulations.</li>
+            <li>(9) Even without a request from the rights holder, the "Company" may take temporary measures if there is a likelihood that an infringement of rights may be recognized.</li>
+            <li>(10) Detailed procedures under Paragraphs (8) through (9) shall be governed by the provisions of relevant laws and regulations.</li>
+            <li>(11) The "Company" does not hold separate enforcement authority over infringements of rights, etc. regarding "User Content", and does not bear the obligation to take enforcement measures against copyright infringement, etc. regarding "User Content". If an infringement of rights, etc. occurs in connection with "User Content", the "Member" must take remedial measures for the infringement himself or herself. However, if a third party other than the "Member" who uploaded the "User Content" reports an infringement of rights, etc. regarding "User Content" posted on "SPOMAN" to the "Company", the matter shall be governed by the provisions of laws such as the [Act on Promotion of Information and Communications Network Utilization and Information Protection].</li>
+            <li>(12) The provisions of this Article are valid while the "Company" operates "SPOMAN" and shall continue to apply even after the "Member" withdraws.</li>
+        </ul>
+
+        <h4>Article 24 Technical Requirements for Using the Service</h4>
+        <p>Technical matters required for using the "Service" provided on "SPOMAN" can be checked on the "SPOMAN" website and the "SPOMAN" application download page.</p>
+
+        <h3>Chapter 5 Withdrawal of an Offer, Refund of Payment, and Termination of the Service Agreement</h3>
+
+        <h4>Article 25 Withdrawal of an Offer, etc.</h4>
+        <ul class="clause-list">
+            <li>(1) A "Member" may withdraw an offer by means such as the Customer Center on the "SPOMAN" website or email.</li>
+            <li>(2) The items of this Paragraph apply to the withdrawal of an offer regarding the purchase of "Points".
+                <ul class="sub-clause-list">
+                    <li>1. A "Member" may withdraw an offer within 7 days from the date of concluding the purchase contract for "Points" or the date on which the "Points" were granted to the "Member's" "ID" under the purchase contract.</li>
+                    <li>2. A "Member" may not withdraw an offer for "Points" against the will of the "Company" in any of the following cases.
+                        <ul class="inner-list">
+                            <li>(a) Where the "Member" has used part of the "Points"</li>
+                            <li>(b) Other cases prescribed by law for the safety of transactions</li>
+                        </ul>
+                    </li>
+                    <li>3. Notwithstanding the preceding Item, if the contents regarding the sale of "Points" presented by the "Company" to the "Member" differ from the contents indicated or advertised, or are performed differently from the contents guided by the "Company" to the "Member", the "Member" may withdraw the offer within 3 months from the date of the transaction, or within 30 days from the date on which the "Member" became aware or could have become aware of such fact.</li>
+                    <li>4. Where the withdrawal of an offer is possible, the "Company" shall, in principle, refund the payment amount by the same means as the payment method, such as by canceling the transaction. However, if the transaction cannot be canceled or the payment amount cannot be refunded by the same means as the payment method, it may be refunded in cash.</li>
+                    <li>5. Matters regarding refunds of "Points" to which this Paragraph does not apply shall be governed by Article 28.</li>
+                </ul>
+            </li>
+            <li>(3) The items of this Paragraph apply to the withdrawal of an offer for "Paid Content".
+                <ul class="sub-clause-list">
+                    <li>1. A "Member" may withdraw an offer within 7 days from the later of the date of concluding the service agreement for the "Paid Content" or the date on which the "Paid Content" becomes available (unless otherwise provided in these Terms, the Operating Policy, etc., the date of availability is deemed to be the date on which access to or the right to use the "Paid Content" is granted to the "Member").</li>
+                    <li>2. A "Member" may not withdraw an offer for "Paid Content" against the will of the "Company" in any of the following cases.
+                        <ul class="inner-list">
+                            <li>(a) "Paid Content" that is used immediately upon the conclusion of the service agreement</li>
+                            <li>(b) "Paid Content" whose use has been completed. However, where a service agreement for "Paid Content" consisting of divisible digital content has been concluded, this shall not apply to the portion whose provision has not commenced.</li>
+                            <li>(c) Where, for goods or "Paid Content", etc. produced individually according to the "Member's" order, or similar goods or "Paid Content", etc., recognizing the withdrawal of an offer, etc. is expected to cause serious and irreparable damage to the "Company", and the "Company" has separately notified the Member of such fact regarding the relevant transaction in advance and obtained the Member's written consent (including electronic documents)</li>
+                            <li>(d) Other cases prescribed by law for the safety of transactions</li>
+                        </ul>
+                    </li>
+                    <li>3. For content for which the withdrawal of an offer is not possible under the sub-items of Item 2, the "Company" shall indicate such fact in a place where the "Member" can recognize it, and shall take measures so that the "Member's" exercise of the right to withdraw an offer is not hindered, by providing trial products of the relevant "Paid Content", information about the "Paid Content", etc. If the "Company" does not take such measures, the "Member" may withdraw the offer notwithstanding Item 2.</li>
+                    <li>4. Notwithstanding the preceding Item, if the contents regarding the usage conditions, etc. of "Paid Content" presented by the "Company" to the "Member" differ from the contents indicated or advertised, or are performed differently from the contents guided by the "Company" to the "Member", the "Member" may withdraw the offer within 3 months from the date of the transaction, or within 30 days from the date on which the "Member" became aware or could have become aware of such fact.</li>
+                    <li>5. When a "Member" withdraws an offer, the Company shall check the details of the service agreement for the "Paid Content", and may contact the "Member" based on the information provided by the "Member" to confirm the "Member's" legitimate reason for withdrawal and may request additional evidence, etc.</li>
+                </ul>
+            </li>
+            <li>(4) When an offer is withdrawn pursuant to Paragraphs (1) through (2), the Company shall handle it in accordance with the following items.
+                <ul class="sub-clause-list">
+                    <li>1. When an offer for "Points" is withdrawn, the "Company" shall, without delay, retrieve all of the "Points" granted to the "Member" and refund the payment within 3 business days. In this case, if the "Company" delays the refund, it shall pay delay interest calculated by multiplying the delay period by the interest rate prescribed in the [Act on the Consumer Protection in Electronic Commerce]. However, in the case of payment by a payment method that requires confirmation of receipt, the refund may be made within 3 business days from the date on which receipt is confirmed.</li>
+                    <li>2. In connection with the preceding Item, with regard to the refund of payment where a "Member" paid through an application provided by the "Company" (in-app payment / In App Purchase), the "Company" will take the necessary measures with respect to the application market from which the "Member" downloaded the application in order to comply with relevant laws and regulations; however, please note that whether an offer can be withdrawn may be affected by the policies of the application market from which the "Member" downloaded the application.</li>
+                    <li>3. When an offer for "Content" is withdrawn, the "Company" shall, without delay, retrieve the right to use the "Paid Content" and refund to the "Member" the "Points" or "Free Points" used when concluding the service agreement for the relevant "Paid Content". However, in this case, if the "Member" has obtained any benefit from the use of the "Paid Content", the corresponding "Points" or "Free Points" may be deducted before the refund.</li>
+                </ul>
+            </li>
+            <li>(5) If a minor concludes a purchase contract for "Points" or a service agreement for "Paid Content" without the consent of a legal representative, the minor or the legal representative may cancel the contract. However, the contract cannot be canceled if the minor purchased "Points" or concluded a service agreement for "Paid Content" with property that the legal representative permitted the minor to dispose of within a specified scope, or if the minor used deceptive means to make others believe that the minor is an adult or that the consent of the legal representative had been obtained.</li>
+            <li>(6) Whether a contracting party under the preceding Paragraph is a minor shall be comprehensively determined based on the mobile device used for payment, the information of the person who executed the payment, the holder of the payment method, etc. In addition, the "Company" may request the submission of documents proving the status of a minor and of a legal representative in order to confirm whether the right of cancellation is being legitimately exercised.</li>
+        </ul>
+
+        <h4>Article 26 Refund of Overpaid or Erroneously Paid Amounts</h4>
+        <ul class="clause-list">
+            <li>(1) If overpaid or erroneously paid amounts occur, the "Company" shall refund them by the same method as the "Member" used for payment, and if a refund by the same method is not possible, the "Company" shall notify the "Member" of this and refund them by the method selected by the "Member".</li>
+            <li>(2) If overpaid or erroneously paid amounts occur due to the "Member's" negligence without intent or negligence on the part of the "Company", the "Member" shall bear the actual costs required for the refund within a reasonable range.</li>
+            <li>(3) Payments made through the application follow the payment methods provided by the app market operator, and if overpaid or erroneously paid amounts occur in the payment process, a refund must be requested from the "Company" or the app market operator. In this case, the refund shall be processed according to the refund policy of each app market operator, depending on the type of operating system of the application through which the "Points" were purchased. For payments not made through the application, refunds shall be processed according to the Company's refund policy.</li>
+            <li>(4) Communication charges (call charges, data charges, etc.) incurred from downloading the application or using network services may be excluded from refunds.</li>
+            <li>(5) The "Company" may contact the Member through the information provided by the "Member" in order to process the refund of overpaid or erroneously paid amounts, and may request the provision of necessary information. The "Company" shall make the refund within 3 business days from the date of receiving the information necessary for the refund from the "Member".</li>
+            <li>(6) Matters regarding overpaid or erroneously paid amounts that are not provided for in this Article shall be refunded in accordance with the Content User Protection Guidelines.</li>
+        </ul>
+
+        <h4>Article 27 Termination of the Agreement</h4>
+        <ul class="clause-list">
+            <li>(1) A "Member" may terminate the service agreement under these Terms at any time by using the My Info &gt; Delete Account menu. In this case, the "Member's" personal information shall be deleted after the termination, except where the "Company" is required to retain the "Member's" personal information in accordance with relevant laws and regulations and the "Company's" Privacy Policy.</li>
+            <li>(2) When a "Member" terminates the agreement, "User Content" uploaded by the "Member" may not be deleted. Please delete your "User Content" before terminating the service agreement whenever possible.</li>
+            <li>(3) A "Member" may terminate the service agreement under these Terms in the following cases.
+                <ul class="sub-clause-list">
+                    <li>1. Where the "Member" cannot use the entire "Service" provided by the "Company" for reasons attributable to the "Company". However, a temporary suspension of the use of the "Service", etc. is not included.</li>
+                    <li>2. Where the "Member" does not consent to an amendment of these Terms</li>
+                    <li>3. Other cases separately determined by the "Company" for consumer protection</li>
+                </ul>
+            </li>
+            <li>(4) The "Company" may terminate the service agreement if a "Member" violates Article 12 of these Terms. In this case, the "Company" shall notify the "Member" of the details by the email registered by the "Member", the contact information registered by the "Member", or other available means of contact.</li>
+            <li>(5) Matters regarding refunds of "Points" upon the termination of the agreement under this Article shall be governed by Article 28.</li>
+        </ul>
+
+        <h4>Article 28 Refund of Points</h4>
+        <ul class="clause-list">
+            <li>(1) The validity period for using "Points" lasts until 5 years have elapsed from the date of purchase of the "Points", and the validity period of "Free Points, etc." shall be as individually indicated/notified so that the "Member" can easily check it before purchasing or acquiring the "Free Points, etc.". If the validity period of "Points" and "Free Points, etc." has passed, the "Points" and "Free Points, etc." shall not be refunded.</li>
+            <li>(2) If a "Member" requests a refund of unused "Points" or "Free Points, etc." among the "Points" or "Free Points, etc." purchased by the "Member" before the validity period under the preceding Paragraph has elapsed, the "Company" shall refund them at the unit price at the time of purchase of the relevant "Points" or "Free Points, etc.". However, the "Company" may establish a separate refund policy in consideration of discounts, etc. on "Points" or "Free Points, etc." products, and such separate refund policy shall be guided and indicated so that the "Member" can easily check it before purchasing the relevant "Points" or "Free Points, etc." product.</li>
+            <li>(3) At the time of a refund, the refund shall be made after deducting the greater of 10% of the refund amount or KRW 1,000 (the "Refund Fee"). Accordingly, if the amount before deducting the "Refund Fee" is less than KRW 1,000, a refund is not possible.</li>
+            <li>(4) If a "Member" tops up "Points" or "Free Points, etc." through acts prohibited by law, such as the theft of payment information, and requests a refund of the "Points" or "Free Points, etc.", the "Company" may refuse the refund of the "Points" or "Free Points, etc.".</li>
+            <li>(5) The "Company" shall not bear separate responsibility for damages arising from the "Member's" failure to enter refund information accurately in connection with a refund.</li>
+            <li>(6) If the agreement is terminated for reasons attributable to the "Member", such as a violation of current laws or a material violation of these Terms, refunds may be restricted.</li>
+        </ul>
+
+        <h3>Chapter 6 Compensation for Damages and Disclaimers</h3>
+
+        <h4>Article 29 Compensation for Damages</h4>
+        <ul class="clause-list">
+            <li>(1) If the "Company" or a "Member" causes damage to the other party by violating these Terms, it shall be liable to compensate for the damage. However, this shall not apply if there is no intent or negligence.</li>
+            <li>(2) Where the "Company" enters into an affiliate agreement with a provider of an individual service provided within "SPOMAN" and provides the individual service to "Members", if damage occurs to a "Member" due to the intent or negligence of the individual service provider after the "Member" has entered into a contract with the individual service provider, the provider of the individual service shall be liable for the damage.</li>
+        </ul>
+
+        <h4>Article 30 Disclaimers</h4>
+        <ul class="clause-list">
+            <li>(1) The "Company" shall not be liable if it cannot provide the "Service" due to natural disasters, war, riots, disturbances, line abnormalities of key telecommunications business operators, or other force majeure events beyond the Company's control.</li>
+            <li>(2) The "Company" shall not be liable for damages arising from the repair, replacement, inspection, or construction of facilities for the "Service", or other similar reasons. However, this shall not apply in the case of the "Company's" intent or negligence.</li>
+            <li>(3) The "Company" shall not be liable for disruptions in the use of the "Service" caused by the intent or negligence of the "Member". However, this shall not apply if the "Member" has an unavoidable or justifiable reason.</li>
+            <li>(4) The "Company" shall not be liable for the reliability, accuracy, etc. of information, materials, etc. posted within "SPOMAN" by "Members" unless there is intent or gross negligence on the part of the "Company".</li>
+            <li>(5) The "Company" has no obligation to intervene in transactions or disputes arising between a "Member" and another "Member" or others through the medium of the "Service", and shall not be liable for damages arising therefrom.</li>
+            <li>(6) The "Company" shall not be liable for damages incurred by "Members" in connection with the use of the "Service" provided free of charge. However, this shall not apply in the case of the "Company's" intent or gross negligence.</li>
+            <li>(7) The "Company" shall not be liable for third-party payments, theft, hacking, etc. arising from the "Member's" failure to manage the "ID", "Password", etc. However, this shall not apply in the case of the "Company's" intent or negligence.</li>
+            <li>(8) The "Company" shall not be liable if the "Member" cannot use all or part of the functions of the "Service" due to a change of the device used by the "Member", device errors, international roaming, etc. However, this shall not apply in the case of the "Company's" intent or negligence.</li>
+            <li>(9) The "Company" does not guarantee the completion of individual webtoon works provided through the "Service", and shall not be liable even if the serialization of individual webtoon works provided through the "Service" is discontinued.</li>
+            <li>(10) The "Company" shall not be liable for damages incurred by "Non-members" from the use of the "Service". However, this shall not apply in the case of the "Company's" intent or negligence.</li>
+        </ul>
+
+        <h3>Chapter 7 Miscellaneous</h3>
+
+        <h4>Article 31 Handling of Member Grievances and Dispute Resolution</h4>
+        <ul class="clause-list">
+            <li>(1) In consideration of the convenience of "Members", the "Company" shall post within "SPOMAN" the methods by which Members may submit opinions or complaints. The "Company" operates a Customer Center to handle such opinions or complaints of Members.</li>
+            <li>(2) If an opinion or complaint raised by a "Member" is objectively recognized as justified, the "Company" shall endeavor to handle it promptly within a reasonable period. However, if the handling takes a long time, the "Company" shall individually notify the "Member" of the reason and the schedule.</li>
+            <li>(3) If a dispute arises between the "Company" and a "Member", the "Member" may apply for mediation to a third-party dispute mediation institution, and the "Company" may follow the mediation of the dispute mediation institution.</li>
+            <li>(4) If a "Member" wishes to object to a restriction on use, termination of the agreement, etc. imposed by the "Company", the "Member" shall submit to the "Company" an objection stating the reasons for the objection within 14 days from the date of such measure.</li>
+            <li>(5) The "Company" shall respond to the "Member" regarding the reasons for the objection within 14 days from the date of receiving the "Member's" objection, and if it is difficult to respond within this period, shall notify the "Member" of the reason and the processing schedule.</li>
+            <li>(6) If the "Member's" objection is valid, the "Company" shall take the necessary measures in connection therewith.</li>
+        </ul>
+
+        <h4>Article 32 Governing Law and Jurisdiction</h4>
+        <ul class="clause-list">
+            <li>(1) These Terms shall be interpreted and governed by the laws of the Republic of Korea.</li>
+            <li>(2) If a lawsuit is filed regarding a dispute that has arisen between the "Company" and a "Member", the court having jurisdiction over the "Member's" domicile at the time of filing (or, if there is no domicile, the court having jurisdiction over the "Member's" place of residence) shall be the court of first instance. If the domicile or residence is unclear, the competent court shall be determined in accordance with the Civil Procedure Act.</li>
+            <li>(3) In the case of a "Member" who has no domicile or residence in Korea, notwithstanding the preceding Paragraph, the Seoul Central District Court of the Republic of Korea shall have jurisdiction.</li>
+        </ul>
+
+        <div class="addendum">
+            <p>※ Addendum<br>These Terms take effect on January 15, 2026.</p>
         </div>
     </div>
 

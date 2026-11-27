@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>스포맨 계정 삭제 요청</title>
+    <title data-en="SPOMAN Account Deletion Request">스포맨 계정 삭제 요청</title>
     <style>
         body {
             font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
@@ -79,11 +79,44 @@
             color: #888;
             text-align: center;
         }
+
+        /* 언어 전환: <html data-lang> 은 lang.js 가 정한다 */
+        html[data-lang="en"] [data-lang-block="ko"],
+        html:not([data-lang="en"]) [data-lang-block="en"],
+        html:not([data-lang]) .lang-switch {
+            display: none;
+        }
+        .lang-switch {
+            margin: -20px -10px 10px 0;
+            text-align: right;
+            font-size: 14px;
+            line-height: 1;
+        }
+        .lang-switch a {
+            display: inline-block;
+            padding: 10px 6px;
+            color: #888;
+            text-decoration: none;
+        }
+        .lang-switch a[aria-current="true"] {
+            color: #1a73e8;
+            font-weight: bold;
+        }
+        .lang-switch span {
+            color: #ccc;
+        }
     </style>
+    <script src="lang.js"></script>
 </head>
 <body>
 
 <div class="container">
+    <nav class="lang-switch" aria-label="언어 / Language">
+        <a href="?lang=ko" data-set-lang="ko" lang="ko">한국어</a>
+        <span aria-hidden="true">|</span>
+        <a href="?lang=en" data-set-lang="en" lang="en">English</a>
+    </nav>
+    <div data-lang-block="ko">
     <h2>계정 탈퇴 및 데이터 삭제 요청</h2>
 
     <p>안녕하세요, <strong>스포맨(SPOMAN)</strong>입니다.<br>
@@ -108,6 +141,34 @@
 
     <div class="info-text">
         문의사항이 있으신 경우 고객센터(youlabsdev@gmail.com)로 연락 주시기 바랍니다.
+    </div>
+    </div>
+    <div data-lang-block="en" lang="en">
+    <h2>Account Deletion and Data Deletion Request</h2>
+
+    <p>Hello, this is <strong>SPOMAN</strong>.<br>
+        If you no longer wish to use the app or would like your personal information deleted, you can request account deletion by following the procedure below.</p>
+
+    <div class="warning-box">
+        <strong>⚠️ Please Note</strong><br>
+        Once your account is deleted, <strong>all of your data, including points, purchase history, and usage records, is destroyed immediately</strong> and cannot be recovered.<br>
+        (However, payment records and other information that must be retained under applicable laws are destroyed after being kept for a certain period.)
+    </div>
+
+    <h3>Procedure</h3>
+    <ul class="step-list">
+        <li>Click the <strong>[Request deletion by email]</strong> button below.</li>
+        <li>In the body of the email, enter <strong>the email address you signed up with</strong> and <strong>your nickname</strong>.</li>
+        <li>After verifying your identity, the person in charge will complete the account deletion within 7 business days and reply to you.</li>
+    </ul>
+
+    <a href="mailto:youlabsdev@gmail.com?subject=[SPOMAN] Account Deletion Request&body=1. Registered email: %0D%0A2. Nickname: %0D%0A3. Reason for request (optional): " class="btn-submit">
+        Request deletion by email
+    </a>
+
+    <div class="info-text">
+        If you have any questions, please contact the Customer Center (youlabsdev@gmail.com).
+    </div>
     </div>
 </div>
 
